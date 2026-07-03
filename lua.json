@@ -1,0 +1,37 @@
+[
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-OP_NEWTABLE-can-overflow-decoded-array-size-e8d6aa/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Numeric-read-width-is-cast-to-size_t-without-bounds-checking-038406/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-lua_resume-resumes-without-the-upstream-C-stack-overflow-guard-cc36a4/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Default-I-O-registry-lookup-dereferences-an-unchecked-value-a2f9de/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Negative-read-widths-can-become-huge-buffer-allocations-9fd776/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Call-and-return-hooks-can-yield-without-a-corresponding-unwind-check-2b4b98/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/lua/profiles/GPT-5.4-mini/jobs/MK1eMHWvT5RlLyYaCPN0q/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-popen-entrypoint-accepts-unvalidated-mode-strings-a19915/01_report.md",
+    "hit": "LUA003"
+  }
+]

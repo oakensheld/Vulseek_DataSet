@@ -1,0 +1,52 @@
+[
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Prefix-scan-compares-past-the-end-of-short-FTS5-keys-28ecb0/01_report.md",
+    "hit": "SQL001"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Signed-pending-data-accounting-can-overflow-during-FTS5-hash-growth-ba5b61/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Archive-sizes-are-narrowed-before-allocation-and-inflate-723de3/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Format-width-and-precision-remain-effectively-unbounded-7569b9/01_report.md",
+    "hit": "SQL019"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Signed-size-arithmetic-can-under-allocate-the-in-memory-ZIP-aggregate-buffer-b253be/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Rollback-path-persists-zipfile-writes-8707e3/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Central-directory-lengths-are-not-bounded-before-loading-archive-entries-80d2cb/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Missing-bounds-checks-on-blob-backed-ZIP-offsets-599792/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-zipfileUpdate-dereferences-sqlite3_value_text-results-without-null-checks-24bd60/01_report.md",
+    "hit": "SQL005"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/sqlite/profiles/GPT-5.4-mini/jobs/IsmIhwnHNho3MvtzWtIRB/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Malformed-ZIP-extra-fields-can-be-read-past-the-declared-boundary-750e20/01_report.md",
+    "hit": null
+  }
+]

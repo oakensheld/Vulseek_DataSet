@@ -1,0 +1,217 @@
+[
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PAF-header-parser-divides-by-an-unchecked-channel-count-rerun-945404/01_report.md",
+    "hit": "SND001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-WAVEFORMATEXTENSIBLE-channel-mask-population-allows-one-past-end-write-rerun-8181f0/01_report.md",
+    "hit": "SND017"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-A-law-encode-helpers-index-the-lookup-table-without-clamping-885fa8/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-64-bit-float-fallback-path-copies-doubles-into-a-float-buffer-rerun-8c81f9/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-String-header-growth-request-ignores-the-actual-string-size-bb0902/01_report.md",
+    "hit": "SND010"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PAF-24-bit-init-trusts-header-channel-count-in-size-and-block-math-b61838/01_report.md",
+    "hit": "SND001"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Integer-mu-law-encode-path-negates-INT_MIN-before-table-lookup-c50732/01_report.md",
+    "hit": "SND023"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-A-law-float-double-writers-index-the-encode-table-without-clamping-173a37/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-WAVEFORMATEXTENSIBLE-channel-mask-population-allows-one-past-end-write-3f17f3/01_report.md",
+    "hit": "SND017"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Resource-fork-allocation-failure-is-not-checked-before-fread-a4ae3d/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Unbounded-PAF-channel-count-feeds-allocation-and-block-size-arithmetic-a5fad4/01_report.md",
+    "hit": "SND001"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Unchecked-encoder-buffer-allocation-in-FLAC-write-header-eec342/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-ULAW-float-and-double-writers-index-the-encode-table-without-clamping-12a5f9/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Replacement-double-to-float-read-path-copies-doubles-into-a-float-buffer-6cd0aa/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-AIFF-CHAN-parsing-copies-a-tag-specific-map-without-matching-it-to-file-channels-e354ea/01_report.md",
+    "hit": "SND005"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Unbounded-A-law-encode-table-lookup-in-float-and-double-writers-51f88f/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PAF-header-parser-divides-by-parsed-channel-count-before-validating-it-d260af/01_report.md",
+    "hit": "SND001"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Odd-length-EXIF-payloads-are-padded-after-the-remaining-length-check-0c708b/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-String-serialization-guard-omits-the-prefix-bytes-it-writes-cd3fda/01_report.md",
+    "hit": "SND010,SND012,SND013"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-WAVEFORMATEXTENSIBLE-channel-mask-loop-can-write-one-past-the-allocated-map-6c3115/01_report.md",
+    "hit": "SND017"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PEAK-compatibility-branch-underflows-short-chunk-lengths-b78edd/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-MS-ADPCM-fmt-parsing-divides-by-samplesperblock-before-validating-it-477633/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-mu-law-encoder-indexes-lookup-table-without-clamping-sample-magnitude-62e682/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Short-fact-chunks-are-read-past-their-declared-size-1acd13/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Float-and-double-G.711-encoding-use-unclamped-lookup-indices-e30107/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-INT_MIN-can-overflow-during-A-law-and-mu-law-integer-encoding-bb5e58/01_report.md",
+    "hit": "SND015,SND023"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Binheader-string-writer-reallocates-with-a-fixed-size-746506/01_report.md",
+    "hit": "SND010"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Large-resource-forks-are-read-without-checking-calloc-success-1c96f5/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-WAVEX-channel-mask-copy-allows-one-past-the-allocated-channel-map-f9493d/01_report.md",
+    "hit": "SND017"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-FLAC-open-path-dereferences-codec-state-before-checking-allocation-539beb/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PAF-header-accepts-non-positive-channel-counts-before-arithmetic-fede20/01_report.md",
+    "hit": "SND001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-AIFF-string-serializer-copies-a-NUL-byte-past-the-checked-span-31928f/01_report.md",
+    "hit": "SND012"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-AIFF-MARK-chunk-allocates-before-enforcing-the-marker-cap-3d021c/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-WAVEX-channel-mask-parsing-can-write-one-past-channel_map-ab69e4/01_report.md",
+    "hit": "SND017"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Exact-fit-filename-is-silently-truncated-before-open-c8ea3f/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Long-basenames-are-silently-truncated-before-resource-fork-probing-0f9e70/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-String-write-path-omits-space-for-the-null-terminator-92c791/01_report.md",
+    "hit": "SND012"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Replacement-double-to-float-read-path-over-copies-into-the-destination-buffer-80c2d0/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PAF-header-parser-accepts-zero-channels-into-divide-modulo-arithmetic-f1286f/01_report.md",
+    "hit": "SND001"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-AIFF-COMT-chunk-can-underflow-its-trailing-skip-length-8f8ec6/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Basename-truncation-can-desynchronize-resource-fork-probing-ee1abc/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Empty-recognized-channel-list-can-underflow-the-channel-mask-label-buffer-ba1898/01_report.md",
+    "hit": "SND020"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libsndfile/profiles/GPT-5.4-mini/jobs/bgb6Yd0qXUMv4mAgqvOPK/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Off-by-one-channel-mask-bounds-check-can-write-past-channel_map-e903f9/01_report.md",
+    "hit": "SND017"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libpng/profiles/GPT-5.4-mini/jobs/TMmXELMJbRoYoQ3WfQAFs/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-png_set_text_2-sums-unbounded-text-lengths-without-overflow-guard-a653ff/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libpng/profiles/GPT-5.4-mini/jobs/TMmXELMJbRoYoQ3WfQAFs/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-IHDR-row-size-guard-is-effectively-a-no-op-before-row-buffer-sizing-e33cff/01_report.md",
+    "hit": "PNG005"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libpng/profiles/GPT-5.4-mini/jobs/TMmXELMJbRoYoQ3WfQAFs/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Quantize-setup-trusts-palette-counts-without-validating-sign-or-upper-bounds-2ac326/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libpng/profiles/GPT-5.4-mini/jobs/TMmXELMJbRoYoQ3WfQAFs/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Signed-overflow-in-RGB-to-gray-coefficient-validation-40b27e/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libpng/profiles/GPT-5.4-mini/jobs/TMmXELMJbRoYoQ3WfQAFs/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-png_set_text_2-sums-text-field-lengths-without-an-overflow-guard-008923/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libpng/profiles/GPT-5.4-mini/jobs/TMmXELMJbRoYoQ3WfQAFs/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Signed-addition-in-RGB-to-gray-coefficient-check-can-overflow-before-validation-d34ad6/01_report.md",
+    "hit": null
+  }
+]

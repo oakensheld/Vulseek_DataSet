@@ -1,0 +1,232 @@
+[
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Field-getter-ignores-strile-materialization-failure-before-returning-offset-pointers-89420e/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-TIFFReadEncodedStripGetStripSize-can-wrap-strip-counts-and-divide-by-zero-on-large-images-8fc64d/01_report.md",
+    "hit": "TIF003"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Unbounded-strip-chop-allocation-from-attacker-controlled-bytecount-17b1a4/01_report.md",
+    "hit": "TIF007"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Predictor-tile-wrapper-can-step-past-a-partial-row-6a5530/01_report.md",
+    "hit": "TIF001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-JBIGDecode-copies-decoded-output-without-enforcing-the-destination-size-61e486/01_report.md",
+    "hit": "TIF013"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-BitsPerSample-is-used-as-an-unchecked-shift-count-when-sizing-palette-tables-483c65/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-OJPEG-raw-data-conversion-state-is-not-reset-on-tile-changes-c2873d/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-LogLuv-strip-tile-wrappers-can-overrun-on-partial-buffers-d6bd82/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Inverted-tile-bytecount-cap-leaves-oversized-raw-tile-reads-unchecked-3ead2a/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-JBIG-decode-copies-the-full-decoded-image-without-bounding-it-to-the-caller-buffer-80edca/01_report.md",
+    "hit": "TIF013"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Write-path-derives-colormap-and-transfer-function-lengths-from-unchecked-bit-depth-f1343c/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Predictor-tile-wrapper-can-step-past-a-partial-row-a14947/01_report.md",
+    "hit": "TIF001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-JBIGDecode-copies-decoded-output-without-enforcing-the-destination-size-e3a694/01_report.md",
+    "hit": "TIF013"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Negative-encoded-read-size-reaches-codec-callbacks-134f61/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-LogLuv-strip-tile-decode-assumes-row-aligned-output-length-only-via-assert-dcd0d8/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-TIFFVSetField-no-longer-invalidates-per-sample-arrays-after-sample-count-mutations-24af18/01_report.md",
+    "hit": "TIF012"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Tile-loader-s-bytecount-cap-is-inverted-allowing-attacker-controlled-raw-buffer-growth-aa309c/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Caller-supplied-output-buffer-is-handed-to-codec-decode-without-size-validation-5d7850/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-TIFFPrintDirectory-can-walk-past-the-stored-transfer-function-array-count-625322/01_report.md",
+    "hit": "TIF011"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Custom-tag-list-length-is-not-rolled-back-after-realloc-failure-920c63/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-SGILog-bootstrap-installs-an-unconditional-close-time-metadata-rewrite-e1c63f/01_report.md",
+    "hit": "TIF005"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PixarLog-bootstrap-ignores-table-construction-failure-before-installing-codec-callbacks-0f68be/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-TIFFFillTile-fails-to-apply-its-intended-cap-to-attacker-controlled-tile-byte-counts-539e1a/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-JBIG-bootstrap-exposes-a-decode-path-that-copies-decoded-output-without-bounding-it-to-the-caller-buffer-475935/01_report.md",
+    "hit": "TIF013"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Custom-tag-list-length-is-incremented-before-realloc-succeeds-a82845/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-LogLuv-strip-tile-decode-accepts-non-row-aligned-sizes-626542/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Custom-tag-list-length-is-incremented-before-realloc-succeeds-e9759e/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Oversized-strip-and-tile-bytecounts-bypass-the-intended-raw-buffer-cap-7c3597/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Nonpositive-user-buffer-length-falls-back-to-file-bytecount-9f43a7/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-JBIG-decode-no-longer-aborts-when-the-decoded-image-exceeds-the-caller-buffer-d611eb/01_report.md",
+    "hit": "TIF013"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Transfer-function-printer-reads-past-the-three-stored-transfer-function-tables-e43421/01_report.md",
+    "hit": "TIF011"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Failed-custom-tag-realloc-leaves-custom-value-count-out-of-sync-9abc83/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Unchecked-BitsPerSample-drives-colormap-and-transfer-function-buffer-sizing-453183/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PixarLog-cleanup-rewrites-sample-metadata-without-clearing-dependent-tables-319915/01_report.md",
+    "hit": "TIF006"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Predictor-init-installs-arithmetic-hooks-without-enforcing-row-size-invariants-cdaa61/01_report.md",
+    "hit": "TIF001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Predictor-postdecode-can-walk-past-a-too-small-user-output-buffer-7e869f/01_report.md",
+    "hit": "TIF001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-SGILog-data-format-changes-do-not-resynchronize-codec-pixel-size-2b1cbf/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Transfer-function-printing-iterates-past-the-three-slot-array-7bc2bb/01_report.md",
+    "hit": "TIF011"
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Strile-accessor-drops-load-failures-into-a-zero-offset-that-callers-reuse-fd218f/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "likely_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-TIFFGetField-ignores-deferred-strile-loading-failure-before-returning-strip-tile-arrays-243fab/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-PixarLog-row-length-calculation-can-overflow-the-encode-decode-bounds-check-b45b53/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Custom-tag-list-count-is-incremented-before-realloc-success-is-known-76dd6e/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-JBIG-decode-keeps-copying-after-decoded-size-exceeds-the-requested-buffer-5d12b1/01_report.md",
+    "hit": "TIF013"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Custom-tag-count-is-incremented-before-allocation-succeeds-75f0c1/01_report.md",
+    "hit": null
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-Predictor-tile-wrappers-do-not-clamp-the-final-row-to-the-remaining-buffer-length-c44774/01_report.md",
+    "hit": "TIF001"
+  },
+  {
+    "analysisResult": "real_vulnerability",
+    "analysisReportHostPath": "/data/exp/dkzou/dokploy-data/projects/libtiff/profiles/GPT-5.4-mini/jobs/CN1k9UkWeE_kqzAbzMt8P/scanning/full_scan/stages/analyze-finding/tasks/Candidate-Analysis-TransferFunction-curve-printing-walks-past-the-fixed-three-channel-array-16727f/01_report.md",
+    "hit": "TIF011"
+  }
+]
